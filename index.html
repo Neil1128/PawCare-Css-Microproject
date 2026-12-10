@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<head>
+    
+    <title>PawCare</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <div class="menu">
+        <div class="logo">🐾 Paw<span>Care</span></div>
+        <div class="links">
+            <a href="#home">Home</a>
+            <a href="#report">Report</a>
+            <a href="#view">Reports</a>
+            <a href="#feeding">Feeding</a>
+            <a href="#volunteer">Volunteer</a>
+            <a href="#awareness">Awareness</a>
+            <a href="#sdg">SDG</a>
+        </div>
+    </div>
+
+    <!-- HOME -->
+    <div class="hero" id="home">
+        <div class="hero-text">
+            <p class="tag">❤️ Every animal deserves care</p>
+            <h1>Help the animals <br> that <span>need you</span></h1>
+            <p>
+                Report injured, sick, hungry or homeless animals
+                and connect with people who can help.
+                One simple place for everyone.
+            </p>
+            <a class="btn" href="#report">🚨 Report an Animal</a>
+            <a class="btn yellow" href="#volunteer">🙋 Be a Volunteer</a>
+        </div>
+
+        <div class="hero-img">
+            <img
+                src="c:\Users\parik\Downloads\1dc9caf8c7ede4c33156bbcaa5edbaba.jpg"
+                alt="Dogs together">
+        </div>
+    </div>
+
+    <!-- STATS -->
+    <div class="stats">
+        <div class="stat"><span id="s1">0</span>Reports</div>
+        <div class="stat"><span id="s2">0</span>Rescued</div>
+        <div class="stat"><span id="s3">0</span>Volunteers</div>
+        <div class="stat"><span>3</span>Feeding Stations</div>
+    </div>
+
+    <!-- REPORT AN ANIMAL -->
+    <div class="section" id="report">
+        <h2>🚨 Report an Animal</h2>
+        <p class="sub">Tell us where the animal is and what happened.</p>
+
+        <div class="two">
+            <img class="side-img"
+                src="https://images.pexels.com/photos/1174081/pexels-photo-1174081.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Person caring for a puppy">
+
+            <div class="box">
+                <input type="text" id="name" placeholder="👤 Your name">
+                <input type="text" id="phone" placeholder="📞 Mobile number (10 digits)">
+
+                <select id="type">
+                    <option value="">-- Problem type --</option>
+                    <option>Injured</option>
+                    <option>Sick</option>
+                    <option>Hungry</option>
+                    <option>Abandoned</option>
+                    <option>Homeless</option>
+                </select>
+
+                <input type="text" id="location" placeholder="📍 Location">
+                <textarea id="desc" placeholder="📝 Describe the animal"></textarea>
+
+                <button class="btn" id="submitBtn">Submit Report</button>
+                <p id="message"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- VIEW REPORTS -->
+    <div class="section purple" id="view">
+        <h2>📋 View Reports</h2>
+        <p class="sub">Track every report so none is forgotten.</p>
+        <div id="reportList"></div>
+    </div>
+
+    <!-- FEEDING STATIONS -->
+    <div class="section" id="feeding">
+        <h2>🍽️ Feeding Stations</h2>
+        <p class="sub">Know where and when animals are fed.</p>
+
+        <div class="cards">
+
+            <div class="card">
+                <img
+                    src="https://images.pexels.com/photos/8876160/pexels-photo-8876160.jpeg?auto=compress&cs=tinysrgb&w=600"
+                    alt="Person feeding a dog">
+                <h3>Park Gate</h3>
+                <p>⏰ 8:00 AM<br>🍚 Rice + Milk
+                Anything leftover can be donated.</p>
+            </div>
+
+            <div class="card">
+                <img
+                    src="https://images.pexels.com/photos/6821106/pexels-photo-6821106.jpeg?auto=compress&cs=tinysrgb&w=600"
+                    alt="Person holding a cat and dog">
+                <h3>Market Corner</h3>
+                <p>⏰ 6:00 PM<br>🍖 Dog food</p>
+            </div>
+
+            <div class="card">
+                <img
+                    src="https://images.pexels.com/photos/3198014/pexels-photo-3198014.jpeg?auto=compress&cs=tinysrgb&w=600"
+                    alt="Cute puppies">
+                <h3>College Road</h3>
+                <p>⏰ 7:30 AM<br>🥛 Roti + Water</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- VOLUNTEERS -->
+    <div class="section mint" id="volunteer">
+        <h2>🙋 Volunteers</h2>
+        <p class="sub">Join the PawCare team and help animals in your area.</p>
+
+        <div class="two">
+            <div class="box">
+                <input type="text" id="vName" placeholder="👤 Your name">
+
+                <select id="vSkill">
+                    <option>Feeding animals</option>
+                    <option>First aid</option>
+                    <option>Rescue</option>
+                    <option>Adoption help</option>
+                </select>
+
+                <button class="btn" id="joinBtn">Join Us</button>
+                <ul id="volList"></ul>
+            </div>
+
+            <img class="side-img"
+                src="https://images.pexels.com/photos/6568946/pexels-photo-6568946.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Volunteer caring for a dog">
+        </div>
+    </div>
+
+    <!-- AWARENESS AND ADOPTION -->
+    <div class="section" id="awareness">
+        <h2>💡 Awareness &amp; Adoption</h2>
+        <p class="sub">Small steps that make a big difference.</p>
+
+        <div class="cards">
+
+            <div class="card">
+                <img
+                    src="https://images.pexels.com/photos/7469213/pexels-photo-7469213.jpeg?auto=compress&cs=tinysrgb&w=600"
+                    alt="Dog vaccination">
+                <h3>💉 Vaccination</h3>
+                <p>Protect animals from diseases.</p>
+            </div>
+
+            <div class="card">
+                <img
+                    src="https://images.pexels.com/photos/2352276/pexels-photo-2352276.jpeg?auto=compress&cs=tinysrgb&w=600"
+                    alt="Animal feeding">
+                <h3>🍚 Feeding</h3>
+                <p>Give clean water and simple food.</p>
+            </div>
+
+            <div class="card">
+                <img
+                    src="https://images.pexels.com/photos/6234633/pexels-photo-6234633.jpeg?auto=compress&cs=tinysrgb&w=600"
+                    alt="Veterinary care for a dog">
+                <h3>🏠 Housing</h3>
+                <p>Give a safe place to stay.
+                  Show compassion and care for animals in need.
+                </p>
+            </div>
+
+            <div class="card">
+                <img
+                    src="https://images.pexels.com/photos/1453479/pexels-photo-1453479.jpeg?auto=compress&cs=tinysrgb&w=600"
+                    alt="Person holding a rescued dog">
+                <h3>❤️ Adoption</h3>
+                <p>Adopt and never abandon a pet.
+                  give them a loving home and a second chance at life.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- SDG -->
+    <div class="section purple" id="sdg">
+        <h2>🌍 SDG Mapping</h2>
+        <p class="sub">PawCare supports the UN Sustainable Development Goals.</p>
+
+        <div class="cards">
+            <div class="sdg" style="background:#4c9f38">
+                SDG 3<br><small>Good Health and Well-being</small>
+            </div>
+
+            <div class="sdg" style="background:#fd9d24">
+                SDG 11<br><small>Sustainable Cities and Communities</small>
+            </div>
+
+            <div class="sdg" style="background:#bf8b2e">
+                SDG 12<br><small>Responsible Consumption and Production</small>
+            </div>
+
+            <div class="sdg" style="background:#56c02b">
+                SDG 15<br><small>Life on Land</small>
+            </div>
+
+            <div class="sdg" style="background:#19486a">
+                SDG 17<br><small>Partnerships for the Goals</small>
+            </div>
+        </div>
+    </div>
+
+  
+
+<!-- YOUTUBE CHANNEL SECTION -->
+<div class="section youtube-section" id="youtube">
+
+    <div class="youtube-content">
+
+        <p class="tag">❤️ Real care. Real stories.</p>
+
+        <h2>🐾 Watch Our Journey</h2>
+
+        <p class="sub">
+            We believe every animal deserves food, love and care.
+            Join us as we feed street dogs, share their daily moments
+            and spread kindness towards animals.
+        </p>
+
+        <img
+            class="youtube-img"
+            src="c:\Users\parik\Downloads\DOG.jpeg "
+            alt="Dogs together">
+
+        <h3>Be a Part of Their Journey ❤️</h3>
+
+        <p>
+            Watch our daily dog-feeding activities,
+            adorable moments and efforts to help street dogs.
+            Every small act of kindness matters!
+        </p>
+
+        <!-- Replace # with your YouTube channel URL -->
+        <a
+            href="https://www.youtube.com/@Pawcare_24x7"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn youtube-btn">
+
+            ▶ Visit Our YouTube Channel
+
+        </a>
+
+    </div>
+
+</div>
+
+    <div class="footer">
+        <p>🐾 PawCare - Website for Animals That Need Help and love</p>
+        <p>Made with ❤️ for animals in need</p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
